@@ -15,3 +15,7 @@ This is a game inspired from the classic Tron game. The player has a ``motorcycl
 * CPU opponent
 * Random starting point for player and/or CPU opponent
 * Option to choose multiple players
+
+# High-level Design
+## Lists
+We will use lists to keep track of a player's motorcycle, a player's trail, a player's individual scoreboard and the main scoreboard which will show the best scores. 
