@@ -20,4 +20,4 @@ This is a game inspired from the classic Tron game. The player has a ``motorcycl
 ## Lists
 We will use lists to keep track of a player's motorcycle, a player's trail.
 ## Dictionaries
-We will use dictionaries to keep track of a player's individual score as well as the main scoreboard which will display the best scores.
+We will use dictionaries to keep track of a player's individual score as well as the main scoreboard which will display the high scores.
