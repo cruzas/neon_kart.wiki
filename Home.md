@@ -9,6 +9,7 @@ This is a game inspired from the classic Tron game and Mario Kart. However, this
 
 ## Instructions
 Player who starts on left: Up = W, Down = S, Right = D, Left = A
+
 Player who starts on right: Up = ^, Down = v, Right = >, Left = <
 
 ## Features
