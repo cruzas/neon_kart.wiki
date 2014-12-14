@@ -13,7 +13,7 @@ This is a game inspired from the classic Tron game and Mario Kart. However, this
 * Background game music and sound effects for player collision
 * Visual animation for player collision
 
-## Work Done
+# Work Done
 ### First Week of Development
 During the first week of development, our team initially searched for prospective modules on https://www.python.org/, eventually deciding upon using the pygame module. Due to the limitation of using the pygame module on python 2.7, we looked for a way to be able to implement it with python 3, ultimately achieving our goal.
 
