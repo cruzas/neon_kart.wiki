@@ -3,7 +3,7 @@ Note that this project is still under development and changes will be made in th
 
 # User Guide
 ## Description
-This is a game inspired from the classic Tron game and Mario Kart. However, this is a twist from the aforementioned games. Each player has three lives. A player loses a life if he/she runs into the other player's trail. Note that a player is allowed to run into their own tail and that there are no "walls" in this game, i.e. if a player goes “beyond” the screen, the player will reappear on the left or the right of the screen or the top or the bottom of the screen, depending on where the player “exited” the screen from. 
+This is a game inspired from the classic Tron game and Mario Kart. However, this is a twist from the aforementioned games. Each player has three lives. A player loses a life if he/she runs into the other player's trail. Note that a player is allowed to run into their own tail and that there are no “walls” in this game, i.e. if a player goes “beyond” the screen, the player will reappear on the left or the right of the screen or the top or the bottom of the screen, depending on where the player “exited” the screen from. 
 ## Features
 * Two players can play this game
 * Each player has a total of 3 lives
