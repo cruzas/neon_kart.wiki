@@ -1,5 +1,5 @@
 Welcome to the Tron Grid wiki!
-Note that this project is still under development and changes will be made in the future to the following documentation. 
+Note that this project is still under development and changes will be made in the future to the following documentation. You may contact us for any feedback you have for our project. Feel free to contact me at: samuel_cruz@outlook.com.
 
 # User Guide
 ## Description
@@ -23,8 +23,4 @@ Afterwards, we started developing the game’s logic, such as what determines th
 In the second week of development, we started thinking about features that the game could include. We decided that the game should include the features mentioned on the first page as well as not having an infinite trail for any player.
 
 In comparison to the first week, this is where we did most of the actual coding of the game. Notably, one of our team members suggested using an object-oriented-paradigm (OOP) for our game. This led us forward in the development of the game as introducing this OOP allowed for the creation of objects to which we could add numerous features. Consequently, this provided an effective way of structuring our program.
-Furthermore, during this week, many visual and audible features were added to the game. This included the addition of icons for the power-ups (designed by our team), a background for the game-screen, background music, game- event sounds, visual effects and notably, the implementation of the trail of each player’s “kart”.  
-
----
-
-You may contact us for any feedback you have for our project. Feel free to contact me at: samuel_cruz@outlook.com.
+Furthermore, during this week, many visual and audible features were added to the game. This included the addition of icons for the power-ups (designed by our team), a background for the game-screen, background music, game- event sounds, visual effects and notably, the implementation of the trail of each player’s “kart”.
