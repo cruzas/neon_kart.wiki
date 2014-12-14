@@ -25,7 +25,7 @@ Subsequently, we followed some tutorials on youtube from an account named “sen
 Afterwards, we started developing the game’s logic, such as what determines the validity of a collision between two objects. This was achieved mainly thanks to the research of one of our team members who led the team to the answer by suggesting an analysis of the logic behind the classic Snake game.
 
 ### Second Week of Development
-In the second week of development, we started thinking about features that the game could include. We decided that the game should include the features mentioned on the first page as well as not having an infinite trail for any player.
+In the second week of development, we started thinking about features that the game could include. We decided that the game should include the features mentioned on above as well as not having an infinite trail for any player.
 
 In comparison to the first week, this is where we did most of the actual coding of the game. Notably, one of our team members suggested using an object-oriented-paradigm (OOP) for our game. This led us forward in the development of the game as introducing this OOP allowed for the creation of objects to which we could add numerous features. As a result, this provided an effective way of structuring our program.
 
