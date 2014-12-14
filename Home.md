@@ -27,4 +27,4 @@ Furthermore, during this week, many visual and audible features were added to th
 
 ---
 
-You may contact us for any feedback you have for our project. Feel free to contact me at: samuel cruz@outlook.com.
+You may contact us for any feedback you have for our project. Feel free to contact me at: samuel_cruz@outlook.com.
