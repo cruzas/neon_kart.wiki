@@ -1,4 +1,4 @@
-Welcome to the Tron Grid wiki!
+Welcome to the Tron Kart wiki!
 Note that this project is still under development and changes will be made in the future to the following documentation. You may contact us for any feedback you have for our project. 
 
 Feel free to contact me at: samuel_cruz@outlook.com.
