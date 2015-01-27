@@ -42,4 +42,3 @@ Furthermore, during this week, many visual and audio features were added to the 
  - Nelson Brochado
  - Sami Rami
  - Samuel Cruz
- - 
