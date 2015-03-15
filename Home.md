@@ -38,7 +38,7 @@ Furthermore, during this week, many visual and audio features were added to the 
 
 ## Tron Team
 
- - Francesco Arrigo
+ - [Francesco Arrigo](https://github.com/framtk)
  - [Nelson Brochado](https://github.com/dossan)
  - [Sami Rami](https://github.com/ramisU)
  - [Samuel Cruz](https://github.com/cruzas)
