@@ -41,4 +41,4 @@ Furthermore, during this week, many visual and audio features were added to the 
  - Francesco Arrigo
  - [Nelson Brochado](https://github.com/dossan)
  - Sami Rami
- - Samuel Cruz
+ - [Samuel Cruz](https://github.com/cruzas)
