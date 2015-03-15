@@ -39,6 +39,6 @@ Furthermore, during this week, many visual and audio features were added to the 
 ## Tron Team
 
  - Francesco Arrigo
- - Nelson Brochado
+ - [Nelson Brochado](https://github.com/dossan)
  - Sami Rami
  - Samuel Cruz
