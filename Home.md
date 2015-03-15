@@ -8,9 +8,9 @@ Feel free to contact me at: samuel_cruz@outlook.com.
 This is a game inspired from the classic Tron game and Mario Kart. However, this is a twist from the aforementioned games. Each player has three lives. A player loses a life if he/she runs into the other player's trail. Note that a player is allowed to run into their own trail and that there are no “walls” in this game, i.e. if a player goes “beyond” the screen, the player will reappear on the left or the right of the screen or the top or the bottom of the screen, depending on where the player “exited” the screen from. 
 
 ## Instructions
-Player who starts on left: Up = W, Down = S, Right = D, Left = A
+Player who starts on left: Up = `W`, Down = `S`, Right = `D`, Left = `A`
 
-Player who starts on right: Up = ^, Down = v, Right = >, Left = <
+Player who starts on right: Up = `^`, Down = `v`, Right = `>`, Left = `<`
 
 ## Features
 * Two players can play this game
