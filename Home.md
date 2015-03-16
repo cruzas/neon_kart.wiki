@@ -50,7 +50,7 @@ Furthermore, during this week, many visual and audio features were added to the 
 
 ### Future
 
-The project will continue to grow up thanks to the contributions of the initial members. One contributions, suggestions and corrections from other people are well-accepted.
+The project will continue to grow up thanks to the contributions of the initial members. Other contributions, suggestions and corrections from other people are well-accepted.
 
 
 ## Tron Team
