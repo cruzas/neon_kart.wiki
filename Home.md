@@ -1,4 +1,5 @@
-Welcome to the Tron Kart wiki!
+# Welcome to the Tron Kart wiki!
+
 Note that this project is still under development and changes will be made in the future to the following documentation. You may contact us for any feedback you have for our project. 
 
 Feel free to contact me at: samuel_cruz@outlook.com.
@@ -8,9 +9,20 @@ Feel free to contact me at: samuel_cruz@outlook.com.
 This is a game inspired from the classic Tron game and Mario Kart. However, this is a twist from the aforementioned games. Each player has three lives. A player loses a life if he/she runs into the other player's trail. Note that a player is allowed to run into their own trail and that there are no “walls” in this game, i.e. if a player goes “beyond” the screen, the player will reappear on the left or the right of the screen or the top or the bottom of the screen, depending on where the player “exited” the screen from. 
 
 ## Instructions
-Player who starts on left: Up = `W`, Down = `S`, Right = `D`, Left = `A`
 
-Player who starts on right: Up = `^`, Down = `v`, Right = `>`, Left = `<`
+For the players:
+
+| Command | Left Player | Right Player |
+|---------|-------------|--------------|
+| Up      | W           | Up Arrow     |
+| Down    | S           | Down Arrow   |
+| Right   | D           | Right Arrow  |
+| Left    | A           | Left Arrow   |
+| Stop    | E           | Right Shift  |
+
+Other instructions:
+
+To pause the game, just type `P`. After pausing, you can continue by typing `C` or quit the application by typing `Q`.
 
 ## Features
 * Two players can play this game
@@ -34,6 +46,11 @@ In the second week of development, we started thinking about features that the g
 In comparison to the first week, this is where we did most of the actual coding of the game. Notably, one of our team members suggested using an object-oriented-paradigm (OOP) for our game. This led us forward in the development of the game as introducing this OOP allowed for the creation of objects to which we could add numerous features. As a result, this provided an effective way of structuring our program.
 
 Furthermore, during this week, many visual and audio features were added to the game. This included the addition of icons for the power-ups (designed by our team), a background for the game-screen, background music, game-event sounds, visual effects and notably, the implementation of the trail of each player’s “kart” and the players' “kart” itself.
+
+
+### Future
+
+The project will continue to grow up thanks to the contributions of the initial members. One contributions, suggestions and corrections from other people are well-accepted.
 
 
 ## Tron Team
