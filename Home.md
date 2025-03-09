@@ -56,6 +56,6 @@ The project will continue to grow up thanks to the contributions of the initial 
 ## Tron Team
 
  - [Francesco Arrigo](https://github.com/framtk)
- - [Nelson Brochado](https://github.com/dossan)
+ - [Nelson Brochado](https://github.com/nbro)
  - [Sami Rami](https://github.com/ramisU)
  - [Samuel Cruz](https://github.com/cruzas)
